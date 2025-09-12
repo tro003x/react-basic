@@ -1,10 +1,11 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 import Meaw from './Billu'
 import Kallu from './kalo'
 import Friends from './friends'
+import Countries from './Components/countries/countries'
+
 
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <div>
        <h1>React Core Concept</h1> 
        </div>
+        <Countries></Countries>
         <Friends></Friends>
         <Kallu></Kallu>
         <Meaw></Meaw>
@@ -28,7 +30,7 @@ function App() {
         
       </div>
       <p className="read-the-docs">
-        HI AURITRO....
+        HI GUYS. THIS IS JUST FOR LEARNIG PURPOSE. SO LEARN WITH FUN AND ENJOY YOUR LEARNING JOURNEY...
       </p>
     </>
   )
